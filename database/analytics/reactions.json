@@ -1,28 +1,28 @@
 {
   "byType": {
-    "smile": 7,
+    "smile": 8,
     "thumbs-up": 5,
     "heart": 36,
     "sparkles": 7,
-    "flame": 8,
+    "flame": 7,
     "star": 4,
     "book-open-text": 3
   },
   "recent": [
     {
       "surprise_id": "x0HylF",
-      "type": "flame",
-      "timestamp": "2026-12-08T08:29:38.732Z"
+      "type": "smile",
+      "timestamp": "2026-12-08T08:29:40.984Z"
     },
     {
       "surprise_id": "x0HylF",
       "type": "flame",
-      "timestamp": "2026-12-08T08:29:24.051Z"
+      "timestamp": "2026-12-08T08:29:26.374Z"
     },
     {
       "surprise_id": "x0HylF",
       "type": "flame",
-      "timestamp": "2026-12-08T08:29:13.164Z"
+      "timestamp": "2026-12-08T08:29:13.653Z"
     },
     {
       "surprise_id": "tDKLgh",
