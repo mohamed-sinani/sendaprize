@@ -4,11 +4,16 @@
     "thumbs-up": 5,
     "heart": 36,
     "sparkles": 7,
-    "flame": 5,
+    "flame": 6,
     "star": 4,
     "book-open-text": 3
   },
   "recent": [
+    {
+      "surprise_id": "x0HylF",
+      "type": "flame",
+      "timestamp": "2026-12-08T08:29:12.851Z"
+    },
     {
       "surprise_id": "tDKLgh",
       "type": "thumbs-up",
