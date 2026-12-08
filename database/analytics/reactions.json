@@ -4,7 +4,7 @@
     "thumbs-up": 5,
     "heart": 36,
     "sparkles": 7,
-    "flame": 6,
+    "flame": 7,
     "star": 4,
     "book-open-text": 3
   },
@@ -12,7 +12,12 @@
     {
       "surprise_id": "x0HylF",
       "type": "flame",
-      "timestamp": "2026-12-08T08:29:13.987Z"
+      "timestamp": "2026-12-08T08:29:16.796Z"
+    },
+    {
+      "surprise_id": "x0HylF",
+      "type": "flame",
+      "timestamp": "2026-12-08T08:29:12.851Z"
     },
     {
       "surprise_id": "tDKLgh",
